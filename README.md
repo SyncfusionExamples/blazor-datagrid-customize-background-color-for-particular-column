@@ -53,8 +53,8 @@ Open the URL displayed in the terminal after the application starts.
 **Documentation**:
 
 * https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app
-* https://blazor.syncfusion.com/documentation/datagrid/excel-exporting
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/excel-exporting
 
 **Live example**:
 
-* https://blazor.syncfusion.com/demos/datagrid/excel-exporting?theme=fluent2
+* https://blazor.syncfusion.com/demos/datagrid/exporting?theme=fluent2
